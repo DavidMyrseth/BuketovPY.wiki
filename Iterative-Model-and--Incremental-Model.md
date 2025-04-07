@@ -95,5 +95,3 @@ Many modern Agile methodologies (like **Scrum**) combine both approaches:
 - **Iterative models** focus on **refining** the product through repeated cycles.
 - **Incremental models** focus on **adding features** in small, usable parts.
 - **Combining both** (as in Agile) provides flexibility and early value delivery.
-
-Would you like a detailed breakdown of a specific model (like Spiral or Scrum)? Let me know! 🚀
