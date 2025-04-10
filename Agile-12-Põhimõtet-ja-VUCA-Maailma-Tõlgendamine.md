@@ -47,3 +47,5 @@ Olulised Mõisted Agile Maailmas
     KISS (Keep It Simple, Stupid) – lihtsuse põhimõte aitab hoida koodi ja protsesse arusaadavana, paremini testitavana ning lihtsamini hallatavana.
 
     CI/CD (Continuous Integration / Continuous Deployment) – pidev integratsioon ja automaatne juurutamine võimaldavad kiiremat arendustsüklit ning vähendavad riske, tagades stabiilse ja pideva väärtuse edastamise.
+
+![432169986-3b93101a-e5e0-4e50-9499-334234b6e72b](https://github.com/user-attachments/assets/29e2cf58-18e5-460f-910b-8fec2afa441a)
