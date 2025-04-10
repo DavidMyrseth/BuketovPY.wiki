@@ -27,3 +27,4 @@ Nõrkused:
 
     Esialgsed inkremendid ei pruugi pakkuda piisavalt funktsionaalsust iseseisvaks kasutamiseks.
 
+![432171028-08d38a81-0cd2-459e-b97d-877d71bcbdfc](https://github.com/user-attachments/assets/8fc04f50-cc64-450c-8ab9-da422e6030a9)
