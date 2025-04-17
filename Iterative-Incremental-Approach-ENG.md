@@ -4,6 +4,8 @@ The goal is to explore different software development methodologies: the Iterati
 🧠 Theoretical Part
 Iterative Model
 
+
+
 The Iterative Model is a software development approach that involves repeating development cycles. A project is divided into smaller parts, each of which is improved and refined through multiple iterations.
 
 Example:
