@@ -1,43 +1,43 @@
-Спринт 1 – Логика игрока
+Sprint 1 – Mängija loogika
 
-    class Player: определяет характеристики игрока (hp, energy, food, alive)
+class Player: määrab mängija omadused (hp, energia, toit, elus)
 
-    rest(): тратит еду, восстанавливает энергию
+rest(): kulutab toitu, taastab energiat
 
-    move(): тратит энергию, вызывает случайное событие
+move(): kulutab energiat, kutsub esile juhusliku sündmuse
 
-    status(): отображает текущие показатели игрока
+status(): kuvab mängija hetkeoleku
 
-Спринт 2 – Случайные события
+Sprint 2 – Juhuslikud sündmused
 
-    random_event(): запускается при движении, может:
+random_event(): käivitub liikumise ajal, võib:
 
-        ничего не сделать
+    mitte midagi teha
 
-        добавить еду
+    lisada toitu
 
-        нанести урон (ловушка)
+    teha kahju (lõks)
 
-        восстановить здоровье
+    taastada tervist
 
-    Проверка: если hp <= 0, игрок умирает
+Kontroll: kui hp <= 0, siis mängija sureb
 
-Спринт 3 – Игровой цикл
+Sprint 3 – Mängutsükkel
 
-    game_loop(): главный цикл игры на 7 дней
+game_loop(): mängu põhitsükkel kestvusega 7 päeva
 
-        выводит статус
+    kuvab staatuse
 
-        предлагает 3 действия (покой, движение, пропуск дня)
+    pakub 3 tegevust (puhkus, liikumine, päeva vahelejätmine)
 
-        обрабатывает выбор пользователя
+    töötleb kasutaja valiku
 
-        завершает игру по итогу дней или при смерти
+    lõpetab mängu päeva lõpus või mängija surma korral
 
-Спринт 4 – Интерфейс и финал
+Sprint 4 – Kasutajaliides ja lõpp
 
-    Добавлены пояснения и текстовые сообщения
+Lisatud selgitavad tekstid ja sõnumid
 
-    Используется time.sleep() для паузы между днями
+Kasutatakse time.sleep() pausideks päevade vahel
 
-    Финальные сообщения: победа или поражение
+Lõppsõnumid: võit või kaotus
