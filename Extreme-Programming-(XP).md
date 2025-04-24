@@ -226,21 +226,3 @@ Independent Task: "E-Shop Data Model ERD"
 Practical Section: Creating a News Generator
 
 Goal: Build a simple news generator that creates random news based on user-selected topics. The structure of the application should be clear and simple, so it can be quickly modified and improved according to XP principles.
-
-Steps:
-
-    User Stories:
-
-        "As a user, I want to see news about technology."
-
-        "As a user, I want to filter news by category."
-
-        "As a user, I want to read the most recent news first."
-
-    Set up Small Releases: Develop one category at a time (e.g., technology, sports) and release frequently for feedback.
-
-    Pair Programming: Work with another developer to build each feature.
-
-    Test-Driven Development (TDD): Write unit tests for the generator to ensure correct functionality.
-
-    Refactor: Keep code clean by eliminating redundancy and improving design.
