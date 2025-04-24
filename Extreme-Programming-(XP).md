@@ -1,46 +1,48 @@
+Extreme Programming (XP)
 Theoretical Section:
 
 Extreme Programming (XP) is an agile development method designed to achieve speed and simplicity by following strict rules and guiding values. XP relies on short development cycles, continuous testing, and close collaboration. The focus is on user feedback and short release cycles, which make the process flexible and adaptable to real-time client needs.
 A Bit of History:
 
-Creator: Kent Beck, one of the leading software development experts known for his contributions to development methodologies.
+    Creator: Kent Beck, one of the leading software development experts known for his contributions to development methodologies.
 
-Developed: XP was created in the 1990s as a response to the need for faster and higher-quality software development processes. The initial inspiration came from Beck's experiences working on projects that emphasized close collaboration and quick changes.
+    Developed: XP was created in the 1990s as a response to the need for faster and higher-quality software development processes. The initial inspiration came from Beck's experiences working on projects that emphasized close collaboration and quick changes.
 
-Agile Software Development Method: XP is one of the most popular Agile methods. Its main goal is to make software development flexible, high-quality, and well-adapted to changing client needs. XP focuses on small iterations, continuous code development, and close collaboration within the team.
+    Agile Software Development Method: XP is one of the most popular Agile methods. Its main goal is to make software development flexible, high-quality, and well-adapted to changing client needs. XP focuses on small iterations, continuous code development, and close collaboration within the team.
 
 Challenges in Implementation
 
 
-Requires High Discipline: XP demands strict adherence to practices like pair programming, continuous integration, and frequent releases. Not all teams are ready for such a high level of discipline.
+    Requires High Discipline: XP demands strict adherence to practices like pair programming, continuous integration, and frequent releases. Not all teams are ready for such a high level of discipline.
 
-Intensive Communication: XP assumes close collaboration within the team and with the client. This can be challenging for remote teams or limited client communication.
+    Intensive Communication: XP assumes close collaboration within the team and with the client. This can be challenging for remote teams or limited client communication.
 
 
 Focus on Development
 
-XP focuses primarily on technical development: high code quality, refactoring, testing, and iterations. Less attention is given to project management or the needs of larger organizations, making Scrum or Kanban more often preferred.
+    XP focuses primarily on technical development: high code quality, refactoring, testing, and iterations. Less attention is given to project management or the needs of larger organizations, making Scrum or Kanban more often preferred.
 
-For leaders looking for clear structure and control, Scrum's framework (sprints, roles, artifacts) is more attractive.
+    For leaders looking for clear structure and control, Scrum's framework (sprints, roles, artifacts) is more attractive.
 
 Not Suitable for Large Projects
 
-XP works best in small teams (3–10 people) because it requires close communication. Implementing XP in larger teams or complex organizational structures can be very difficult.
+    XP works best in small teams (3–10 people) because it requires close communication. Implementing XP in larger teams or complex organizational structures can be very difficult.
 
-In large projects with many stakeholders, Scrum or SAFe (Scaled Agile Framework) offer a more structured approach.
+    In large projects with many stakeholders, Scrum or SAFe (Scaled Agile Framework) offer a more structured approach.
+
 
 Challenges in Understanding Practices
 
-Many XP practices, like pair programming, create skepticism in teams and organizations:
+    Many XP practices, like pair programming, create skepticism in teams and organizations:
 
-Pair programming may seem inefficient because one task requires two people to participate.
+        Pair programming may seem inefficient because one task requires two people to participate.
 
-Continuous code refactoring and writing unit tests may seem unnecessary if the company does not understand the importance of code quality.
+        Continuous code refactoring and writing unit tests may seem unnecessary if the company does not understand the importance of code quality.
 
 Limited Adaptation to Hybrid Methods
 
 
-Modern projects often use hybrid methods (e.g., Scrum + Kanban). XP is less flexible in this regard and is challenging to combine with other approaches.
+    Modern projects often use hybrid methods (e.g., Scrum + Kanban). XP is less flexible in this regard and is challenging to combine with other approaches.
 
     Scrum provides a more understandable and structured process with its roles and artifacts.
 
@@ -54,13 +56,14 @@ When XP is Relevant:
 
 XP Core Values
 
+
     Simplicity
 
-Always seeking the simplest and most efficient solution that meets needs. Simplicity helps avoid excessive complexity and focus on the essential features.
+        Always seeking the simplest and most efficient solution that meets needs. Simplicity helps avoid excessive complexity and focus on the essential features.
 
-Communication
+    Communication
 
-XP emphasizes quick and open communication, allowing team members to discuss issues and find solutions together. Problems are solved faster when the entire team is involved and responds promptly.
+        XP emphasizes quick and open communication, allowing team members to discuss issues and find solutions together. Problems are solved faster when the entire team is involved and responds promptly.
 
     Feedback
 
@@ -72,7 +75,7 @@ XP emphasizes quick and open communication, allowing team members to discuss iss
 
     Respect
 
-Mutual respect among team members and clients is crucial for effective collaboration. XP values the contribution of each member and fosters trust.
+        Mutual respect among team members and clients is crucial for effective collaboration. XP values the contribution of each member and fosters trust.
 
 XP Core Principles
 
@@ -132,6 +135,7 @@ XP Core Principles
 
     Continuous communication – participation of clients and project managers ensures the team understands client needs and adapts the system to changes and demands.
 
+
 12 XP Practices
 
     Planning Game – Used to set plans and define goals.
@@ -168,11 +172,12 @@ Task: Group the 12 XP practices into three categories:
 
     Project Management or Planning Practices
 
+
 Code Refactoring
 
 XP teams use refactoring to deliver well-designed and business-value-providing software in each short iteration. The goal of this technique is to continuously improve the code, removing redundant parts, unnecessary functions, and increasing code cohesion, while decentralizing elements. An XP member would advise keeping the code clean and simple so that it can be easily understood and modified if needed.
 
-image.png
+
 Theoretical Appendix: ERD (Entity-Relationship Diagram) in the XP Context
 
 Why ERD Fits in XP?
