@@ -1,4 +1,6 @@
 Project Description
+![pilt](https://github.com/user-attachments/assets/41c189c7-0713-4f95-b91e-7b62b075f654)
+
 
 News Generator is a web application that allows users to:
 
