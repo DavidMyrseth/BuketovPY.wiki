@@ -220,6 +220,8 @@ function deleteNews(index) {
     }
 }
 
+
+
 style.css
 body {
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
