@@ -5,6 +5,8 @@ Introduction
 
 Lean Software Development is a methodology that focuses on maximizing customer value while minimizing waste in the software development process. It was inspired by lean manufacturing principles, which were developed at Toyota to improve efficiency in production.
 
+![lean](https://github.com/user-attachments/assets/1236e85d-cc11-4353-8000-5cfc39a1d007)
+
 
 Key Principles of Lean
 
