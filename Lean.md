@@ -26,7 +26,8 @@ Lean software development is based on several principles that aim to improve bot
 
     Optimize the whole: Focus on optimizing the entire value stream, not just individual parts or teams.
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fgiphy.com%2Fexplore%2Fsoftware-developer&psig=AOvVaw03VC50sdcNtW4ywIc4cUn3&ust=1746773501035000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCPjwscKkk40DFQAAAAAdAAAAABAE
+![200w](https://github.com/user-attachments/assets/d911d881-bb61-420b-8c89-9e175715ec83)
+
 
 Core Concepts
 
