@@ -4,6 +4,7 @@ Introduction
 
 User Stories are a simple and powerful tool in Agile software development that describe functionality requirements from the end user's perspective. Stories help identify what the user needs and why, without unnecessary technical detail.
 
+![images](https://github.com/user-attachments/assets/2f664476-1ca3-4ea9-b5c7-f89cb7656000)
 
 
 Definition
