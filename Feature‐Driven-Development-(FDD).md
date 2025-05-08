@@ -2,6 +2,8 @@ Introduction
 
 Feature-Driven Development (FDD) is an Agile software development methodology focused on designing and building features that deliver tangible value to end users. Unlike other Agile approaches like Scrum or XP, FDD provides a well-structured process with an emphasis on architecture and code quality. The methodology was introduced by Jeff De Luca in collaboration with Peter Coad in 1997.
 
+
+
 Abbreviation
 
 FDD = Feature-Driven Development
@@ -9,6 +11,8 @@ FDD = Feature-Driven Development
 Translation: Development driven by features
 
 Key Principle: Every system enhancement should be represented as an independent, measurable feature delivering business value.
+
+
 
 Core Principles of FDD
 
@@ -21,6 +25,8 @@ Domain modeling: Strong emphasis on object-oriented design, resulting in a compr
 Team collaboration and role division: Every participant has a defined responsibility for specific components.
 
 Continuous integration and quality control: Code is integrated and tested upon the completion of each feature.
+
+
 
 Five Key Development Stages in FDD
 
@@ -60,6 +66,8 @@ The functionality is implemented and unit tested.
 
 Code is reviewed and integrated into the main repository.
 
+
+
 Feature Example
 
 Description:
@@ -78,6 +86,8 @@ Business logic: Fetching data from the database
 
 Tests: Check sorting, display, and access control for the user’s own data
 
+
+
 Roles in FDD
 
 Chief Architect: Leads model design
@@ -89,6 +99,8 @@ Project Manager: Plans tasks and tracks progress
 Feature Designer: Designs the specific feature architecture
 
 Feature Developer: Implements code based on the design
+
+
 
 Advantages of FDD
 
@@ -102,6 +114,8 @@ Compatible with object-oriented programming
 
 Emphasis on code quality
 
+
+
 Disadvantages of FDD
 
 Requires initial architectural planning, which can be difficult with rapidly changing requirements
@@ -112,13 +126,15 @@ Doesn't cover all aspects of Agile: lacks retrospectives and backlog grooming me
 
 May be complex for small teams without architectural experience
 
-📌 When to Use FDD
+When to Use FDD
 
 For long-term, scalable systems
 
 When predictability, structure, and standardization are essential
 
 When the project requires detailed documentation and quality control
+
+
 
 Useful Resources
 
@@ -127,6 +143,8 @@ Official website: https://featuredrivendevelopment.com/
 Book: "Java Modeling in Color with UML" — Peter Coad, Jeff De Luca
 
 Article: Feature-Driven Development: A Practical Guide — Stephen Palmer
+
+
 
 FDD is a disciplined development approach where every step is measurable, and each feature is a step toward a complete product.
 
