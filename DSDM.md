@@ -6,6 +6,7 @@ Introduction
 
 DSDM (Dynamic Systems Development Method) is an Agile project delivery framework, initially created to provide a structured approach to software development within tight timeframes. It emphasizes the full project lifecycle and is especially effective for large-scale or business-critical systems.
 
+![images](https://github.com/user-attachments/assets/db322a8f-1348-4bf6-ba84-a2cb128cc7d3)
 
 
 Acronym Meaning
