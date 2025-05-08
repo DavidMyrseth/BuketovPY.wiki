@@ -4,6 +4,7 @@ Introduction
 
 Persona is a generalized portrait of a typical user based on data and research. Personas are used in UX design, marketing, and development to better understand the needs, goals, and behavior of the target audience. They help teams develop more relevant interfaces, features, and communication strategies.
 
+![images](https://github.com/user-attachments/assets/34698aec-67ba-4444-963b-0d3740b61ae3)
 
 
 Definition
