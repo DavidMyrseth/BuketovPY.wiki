@@ -2,6 +2,7 @@ Introduction
 
 Feature-Driven Development (FDD) is an Agile software development methodology focused on designing and building features that deliver tangible value to end users. Unlike other Agile approaches like Scrum or XP, FDD provides a well-structured process with an emphasis on architecture and code quality. The methodology was introduced by Jeff De Luca in collaboration with Peter Coad in 1997.
 
+![lifecycleFDD](https://github.com/user-attachments/assets/97bd6ba0-7302-4f10-87b2-ae9633aa9bef)
 
 
 Abbreviation
