@@ -81,6 +81,7 @@ Challenges in Lean
     Requires continuous communication and collaboration, which may be challenging for distributed teams.
 
 
+![programming-software-developer](https://github.com/user-attachments/assets/c975f256-3cff-4c04-b9af-ca60bf633317)
 
 
 Recommended Resources
